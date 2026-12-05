@@ -1,0 +1,13 @@
+case	language	spoken_reference	expected_cleanup
+01	Roman Hindi	Kya kar rahe ho?	Kya kar rahe ho?
+02	Roman Hindi	Khana kha liya?	Khana kha liya?
+03	Hinglish	Kal meeting hai, please document share kar dena.	Kal meeting hai, please document share kar dena.
+04	Hinglish	Main, um, aaj office nahi aa paunga.	Main aaj office nahi aa paunga.
+05	Hindi Devanagari	क्या कर रहे हो?	क्या कर रहे हो?
+06	Indian English	I think we need a more nuanced and pragmatic approach.	I think we need a more nuanced and pragmatic approach.
+07	English	The specification unequivocally requires interoperability.	The specification unequivocally requires interoperability.
+08	English	I need only two, not three.	I need only two, not three.
+09	English	Add coffee, butter and tea. No, remove tea.	Add coffee and butter.
+10	Hinglish	Matlab, main actually kal Patna ja raha hoon, not today.	Matlab, main actually kal Patna ja raha hoon, not today.
+11	English	It is very, very important.	It is very, very important.
+12	English	Send the document by 7:30 p.m., not 7:13.	Send the document by 7:30 p.m., not 7:13.

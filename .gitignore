@@ -1,0 +1,9 @@
+*.apk
+*.jks
+*.p12
+*.keystore
+*.dex
+*.class
+.env
+*PASSWORD*
+*PRIVATE-signing*
